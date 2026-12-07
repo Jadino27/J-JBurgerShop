@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/J-JBurgerShop/static/css/main.d1885515.css",
-    "main.js": "/J-JBurgerShop/static/js/main.59206fd8.js",
+    "main.css": "/J-JBurgerShop/static/css/main.927e3231.css",
+    "main.js": "/J-JBurgerShop/static/js/main.a1cef146.js",
     "static/media/burger3.png": "/J-JBurgerShop/static/media/burger3.11eccfcb1a45834ac9d7.png",
     "static/media/burger2.png": "/J-JBurgerShop/static/media/burger2.3a02b94cd44d825ebb94.png",
     "static/media/bg.jpg": "/J-JBurgerShop/static/media/bg.8bcdc477de5711ccac1c.jpg",
@@ -18,11 +18,11 @@
     "static/media/fa-v4compatibility.ttf": "/J-JBurgerShop/static/media/fa-v4compatibility.0e3a648be390bd8cb094.ttf",
     "static/media/fa-v4compatibility.woff2": "/J-JBurgerShop/static/media/fa-v4compatibility.68577e40f3e70067b5da.woff2",
     "index.html": "/J-JBurgerShop/index.html",
-    "main.d1885515.css.map": "/J-JBurgerShop/static/css/main.d1885515.css.map",
-    "main.59206fd8.js.map": "/J-JBurgerShop/static/js/main.59206fd8.js.map"
+    "main.927e3231.css.map": "/J-JBurgerShop/static/css/main.927e3231.css.map",
+    "main.a1cef146.js.map": "/J-JBurgerShop/static/js/main.a1cef146.js.map"
   },
   "entrypoints": [
-    "static/css/main.d1885515.css",
-    "static/js/main.59206fd8.js"
+    "static/css/main.927e3231.css",
+    "static/js/main.a1cef146.js"
   ]
 }
